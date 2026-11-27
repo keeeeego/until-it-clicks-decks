@@ -1729,5 +1729,22 @@
     "version": "1.3.0",
     "updatedAt": "2026-11-16",
     "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/excel_shortcuts_1.json"
+  },
+  {
+    "id": "trivia_20261128_468",
+    "title": "💡 日常を支える「見えない」驚き30",
+    "note": "教養・サイエンス > 雑学・豆知識 - 💡 日常を支える「見えない」驚き30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-11-28",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261128_468.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "雑学・豆知識",
+      "level3": "身近なインフラ・サービスの秘密",
+      "level4": null
+    }
   }
 ]
