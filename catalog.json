@@ -1746,5 +1746,22 @@
       "level3": "身近なインフラ・サービスの秘密",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261128_311",
+    "title": "👻 それホント？都市伝説・迷信の真実30",
+    "note": "雑学・サイエンス > 雑学 / 科学 / 心理学 - 👻 それホント？都市伝説・迷信の真実30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-11-28",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261128_311.json",
+    "hierarchy": {
+      "level1": "雑学・サイエンス",
+      "level2": "雑学 / 科学 / 心理学",
+      "level3": "都市伝説の真相 / 迷信の科学 / 人間心理",
+      "level4": null
+    }
   }
 ]
