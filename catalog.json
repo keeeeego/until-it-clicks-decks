@@ -1763,5 +1763,22 @@
       "level3": "都市伝説の真相 / 迷信の科学 / 人間心理",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261129_347",
+    "title": "🤯 「へぇ」連発！常識のウソ・ホント30",
+    "note": "教養・サイエンス > 雑学・豆知識 - 🤯 「へぇ」連発！常識のウソ・ホント30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-11-29",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261129_347.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "雑学・豆知識",
+      "level3": "常識のウソ・ホント",
+      "level4": null
+    }
   }
 ]
