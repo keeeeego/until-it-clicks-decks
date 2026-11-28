@@ -1780,5 +1780,22 @@
       "level3": "常識のウソ・ホント",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261129_127",
+    "title": "🧐 日常の『なるほど！』モノと習慣の理由30",
+    "note": "教養・サイエンス > 雑学・豆知識 - 🧐 日常の『なるほど！』モノと習慣の理由30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-11-29",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261129_127.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "雑学・豆知識",
+      "level3": "日常のモノ・習慣の理由",
+      "level4": null
+    }
   }
 ]
