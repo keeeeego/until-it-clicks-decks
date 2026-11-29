@@ -1814,5 +1814,22 @@
       "level3": "デザインの裏側・記号学",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261130_564",
+    "title": "🤔 当たり前を疑う！人間と社会の奇妙な仕組み30",
+    "note": "教養・サイエンス > 雑学・豆知識 - 🤔 当たり前を疑う！人間と社会の奇妙な仕組み30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-11-30",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261130_564.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "雑学・豆知識",
+      "level3": "行動と習慣の起源",
+      "level4": null
+    }
   }
 ]
