@@ -1797,5 +1797,22 @@
       "level3": "日常のモノ・習慣の理由",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261130_994",
+    "title": "💡 見慣れたマークの秘密！デザイン雑学30",
+    "note": "カルチャー > 雑学・豆知識 - 💡 見慣れたマークの秘密！デザイン雑学30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-11-30",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261130_994.json",
+    "hierarchy": {
+      "level1": "カルチャー",
+      "level2": "雑学・豆知識",
+      "level3": "デザインの裏側・記号学",
+      "level4": null
+    }
   }
 ]
