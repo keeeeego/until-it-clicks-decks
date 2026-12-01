@@ -1865,5 +1865,22 @@
       "level3": "世界の習慣と価値観",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261202_234",
+    "title": "🧬 人間って不思議！進化が教える心の秘密30",
+    "note": "マインド > 心理学 - 🧬 人間って不思議！進化が教える心の秘密30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-02",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261202_234.json",
+    "hierarchy": {
+      "level1": "マインド",
+      "level2": "心理学",
+      "level3": "進化心理学",
+      "level4": null
+    }
   }
 ]
