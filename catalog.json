@@ -1916,5 +1916,22 @@
       "level3": "歴史の裏話",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261204_433",
+    "title": "🔬 科学で暴く！身近な現象のウソ・ホント30",
+    "note": "教養・サイエンス > 科学・テクノロジー - 🔬 科学で暴く！身近な現象のウソ・ホント30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-04",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261204_433.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "科学・テクノロジー",
+      "level3": "身近な科学の裏側",
+      "level4": null
+    }
   }
 ]
