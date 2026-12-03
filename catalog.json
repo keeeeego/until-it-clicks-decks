@@ -1933,5 +1933,22 @@
       "level3": "身近な科学の裏側",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261204_485",
+    "title": "🌍 世界の珍習・奇祭のウラ側30選",
+    "note": "カルチャー > カルチャー・雑学 - 🌍 世界の珍習・奇祭のウラ側30選",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-04",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261204_485.json",
+    "hierarchy": {
+      "level1": "カルチャー",
+      "level2": "カルチャー・雑学",
+      "level3": "世界の生活文化・慣習",
+      "level4": null
+    }
   }
 ]
