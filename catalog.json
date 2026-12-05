@@ -2001,5 +2001,22 @@
       "level3": "世界の珍事件・制度の裏話",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261206_824",
+    "title": "🧪 知ると眠れなくなる科学の裏側30",
+    "note": "教養・サイエンス > 科学 - 🧪 知ると眠れなくなる科学の裏側30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-06",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261206_824.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "科学",
+      "level3": "物理・化学・身近な現象",
+      "level4": null
+    }
   }
 ]
