@@ -2052,5 +2052,22 @@
       "level3": "身の回りの物理現象",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261208_318",
+    "title": "📜 歴史を変えた「まさか」の物質・道具30",
+    "note": "歴史 > 世界史 - 📜 歴史を変えた「まさか」の物質・道具30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-08",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261208_318.json",
+    "hierarchy": {
+      "level1": "歴史",
+      "level2": "世界史",
+      "level3": "産業と生活の裏歴史",
+      "level4": null
+    }
   }
 ]
