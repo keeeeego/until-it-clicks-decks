@@ -2120,5 +2120,22 @@
       "level3": "都市伝説・身近なルール",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261210_661",
+    "title": "🏷️ 雑学王が唸る！プロダクトの裏面史30",
+    "note": "カルチャー > 生活・文化 - 🏷️ 雑学王が唸る！プロダクトの裏面史30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-10",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261210_661.json",
+    "hierarchy": {
+      "level1": "カルチャー",
+      "level2": "生活・文化",
+      "level3": "デザイン・インダストリアル",
+      "level4": null
+    }
   }
 ]
