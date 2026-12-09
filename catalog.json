@@ -2103,5 +2103,22 @@
       "level3": "産業・インフラ史",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261210_690",
+    "title": "📜 法律と制度の「まさか」な起源30",
+    "note": "カルチャー > 生活・文化 - 📜 法律と制度の「まさか」な起源30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-10",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261210_690.json",
+    "hierarchy": {
+      "level1": "カルチャー",
+      "level2": "生活・文化",
+      "level3": "都市伝説・身近なルール",
+      "level4": null
+    }
   }
 ]
