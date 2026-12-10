@@ -2137,5 +2137,22 @@
       "level3": "デザイン・インダストリアル",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261211_540",
+    "title": "📜 資本主義を狂わせた「まさか」の経済裏話30",
+    "note": "歴史 > 世界史 - 📜 資本主義を狂わせた「まさか」の経済裏話30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-11",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261211_540.json",
+    "hierarchy": {
+      "level1": "歴史",
+      "level2": "世界史",
+      "level3": "産業・生活の裏歴史",
+      "level4": null
+    }
   }
 ]
