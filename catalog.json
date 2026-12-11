@@ -2171,5 +2171,22 @@
       "level3": "現代社会の都市伝説と真実",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261212_324",
+    "title": "📜 歴史を動かした「意外なミスと偶然」30選",
+    "note": "教養・サイエンス > 歴史 - 📜 歴史を動かした「意外なミスと偶然」30選",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-12",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261212_324.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "歴史",
+      "level3": "産業・生活史",
+      "level4": null
+    }
   }
 ]
