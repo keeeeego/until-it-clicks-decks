@@ -2239,5 +2239,22 @@
       "level3": "生体・身体の仕組み",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261214_222",
+    "title": "☕ 物理と化学で解き明かす身近な謎30",
+    "note": "教養・サイエンス > 科学・物理 - ☕ 物理と化学で解き明かす身近な謎30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-14",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261214_222.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "科学・物理",
+      "level3": "身の回りの不思議",
+      "level4": null
+    }
   }
 ]
