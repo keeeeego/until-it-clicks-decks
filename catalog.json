@@ -2375,5 +2375,22 @@
       "level3": "身近な現象の裏側",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261218_328",
+    "title": "🌀 脳と物理のバグが起こす錯覚現象30",
+    "note": "教養・サイエンス > 科学 - 🌀 脳と物理のバグが起こす錯覚現象30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-18",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261218_328.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "科学",
+      "level3": "知覚・物理のバグ",
+      "level4": null
+    }
   }
 ]
