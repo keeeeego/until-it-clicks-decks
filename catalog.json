@@ -2409,5 +2409,22 @@
       "level3": "物理・物質の裏話",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261219_517",
+    "title": "🎭 無意識をハックする行動経済学30",
+    "note": "教養・サイエンス > 心理学 - 🎭 無意識をハックする行動経済学30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-19",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261219_517.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "心理学",
+      "level3": "現代社会と行動経済学",
+      "level4": null
+    }
   }
 ]
