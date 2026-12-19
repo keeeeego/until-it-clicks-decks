@@ -2426,5 +2426,22 @@
       "level3": "現代社会と行動経済学",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261220_417",
+    "title": "🎭 人間関係の裏を暴くダーク心理学30",
+    "note": "マインド > 心理学 - 🎭 人間関係の裏を暴くダーク心理学30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-20",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261220_417.json",
+    "hierarchy": {
+      "level1": "マインド",
+      "level2": "心理学",
+      "level3": "対人認知・コミュニケーション",
+      "level4": null
+    }
   }
 ]
