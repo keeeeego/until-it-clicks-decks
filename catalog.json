@@ -2477,5 +2477,22 @@
       "level3": "知られざる道具と生活",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261221_976",
+    "title": "🏛️ 人類を狂わせた「禁断の遺産」歴史30",
+    "note": "歴史 > 世界史 - 🏛️ 人類を狂わせた「禁断の遺産」歴史30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-21",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261221_976.json",
+    "hierarchy": {
+      "level1": "歴史",
+      "level2": "世界史",
+      "level3": "産業と社会の裏歴史",
+      "level4": null
+    }
   }
 ]
