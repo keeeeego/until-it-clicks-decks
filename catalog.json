@@ -2460,5 +2460,22 @@
       "level3": "地球・物理現象",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261221_791",
+    "title": "🗝️ 文明の裏を暴く！道具と空間の裏面史30",
+    "note": "カルチャー > 文化・習慣 - 🗝️ 文明の裏を暴く！道具と空間の裏面史30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-21",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261221_791.json",
+    "hierarchy": {
+      "level1": "カルチャー",
+      "level2": "文化・習慣",
+      "level3": "知られざる道具と生活",
+      "level4": null
+    }
   }
 ]
