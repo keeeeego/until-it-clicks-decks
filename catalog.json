@@ -2528,5 +2528,22 @@
       "level3": "産業・インフラ裏面史",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261223_866",
+    "title": "🧪 知ると世界の見方が変わる物質の裏側30",
+    "note": "教養・サイエンス > 科学 - 🧪 知ると世界の見方が変わる物質の裏側30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-23",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261223_866.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "科学",
+      "level3": "化学・物質の裏側",
+      "level4": null
+    }
   }
 ]
