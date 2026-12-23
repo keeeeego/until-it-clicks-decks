@@ -2579,5 +2579,22 @@
       "level3": "現代物理・時空の秘密",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261224_900",
+    "title": "🌋 地球の常識が覆る！ヤバすぎる自然現象30",
+    "note": "教養・サイエンス > 科学 - 🌋 地球の常識が覆る！ヤバすぎる自然現象30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-24",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261224_900.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "科学",
+      "level3": "地球科学・自然",
+      "level4": null
+    }
   }
 ]
