@@ -2562,5 +2562,22 @@
       "level3": "身近な物理現象",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261224_691",
+    "title": "🌌 常識が崩壊する！時空と物理の奇妙な現実30",
+    "note": "教養・サイエンス > 科学 - 🌌 常識が崩壊する！時空と物理の奇妙な現実30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-24",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261224_691.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "科学",
+      "level3": "現代物理・時空の秘密",
+      "level4": null
+    }
   }
 ]
