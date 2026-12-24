@@ -2596,5 +2596,22 @@
       "level3": "地球科学・自然",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261225_788",
+    "title": "🌌 常識がバグる！世界のヤバい物理現象30",
+    "note": "教養・サイエンス > サイエンス - 🌌 常識がバグる！世界のヤバい物理現象30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-25",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261225_788.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "サイエンス",
+      "level3": "宇宙・地球・物理現象",
+      "level4": null
+    }
   }
 ]
