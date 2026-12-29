@@ -2783,5 +2783,22 @@
       "level3": "現代社会の裏面史",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20261230_531",
+    "title": "🏷️ 大人が唸る！身近なブランドの裏面史30",
+    "note": "教養・サイエンス > カルチャー - 🏷️ 大人が唸る！身近なブランドの裏面史30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2026-12-30",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20261230_531.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "カルチャー",
+      "level3": "現代社会・隠された真実",
+      "level4": null
+    }
   }
 ]
