@@ -2851,5 +2851,22 @@
       "level3": "失われた世界",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20270101_178",
+    "title": "🎮 常識が覆る！ゲームと遊びの裏面史30",
+    "note": "カルチャー > 文化・生活 - 🎮 常識が覆る！ゲームと遊びの裏面史30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2027-01-01",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20270101_178.json",
+    "hierarchy": {
+      "level1": "カルチャー",
+      "level2": "文化・生活",
+      "level3": "娯楽・ゲームの歴史",
+      "level4": null
+    }
   }
 ]
