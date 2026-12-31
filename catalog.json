@@ -2834,5 +2834,22 @@
       "level3": "感覚と知覚の不思議",
       "level4": null
     }
+  },
+  {
+    "id": "trivia_20270101_572",
+    "title": "🏛️ 歴史から消された「まさか」の黒歴史30",
+    "note": "教養・サイエンス > 歴史・文化 - 🏛️ 歴史から消された「まさか」の黒歴史30",
+    "cardCount": 30,
+    "version": "1.3.0",
+    "schemaVersion": 3,
+    "ttsLang": "ja-JP",
+    "updatedAt": "2027-01-01",
+    "downloadUrl": "https://raw.githubusercontent.com/keeeeego/until-it-clicks-decks/main/decks/trivia_20270101_572.json",
+    "hierarchy": {
+      "level1": "教養・サイエンス",
+      "level2": "歴史・文化",
+      "level3": "失われた世界",
+      "level4": null
+    }
   }
 ]
